@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+.top-header{
+    background-color: rgb(153, 152, 151);
+   
+}
+.
+.img-zoom{
+  transition: transform .2s;
+
+}
+.img-zoom:hover{
+     transform: scale(1.5);
+}
